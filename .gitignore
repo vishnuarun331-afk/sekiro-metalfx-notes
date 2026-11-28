@@ -1,0 +1,8 @@
+# Captures and decoded textures contain the game's assets
+*.gputrace
+*.gputrace/
+MTLTexture-*
+MTLBuffer-*
+*.png
+.DS_Store
+__pycache__/
